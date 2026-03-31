@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at top, #1f2937, #020617);
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* layout wrapper */
+.app {
+  width: min(90%, 700px);
+}
+
+/* header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+/* card */
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 14px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+}
+
+/* button */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+/* output */
+pre {
+  background: #020617;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  color: #22c55e;
+  overflow-x: auto;
+}
+
+/* code blocks */
+code {
+  display: block;
+  margin-top: 8px;
+  padding: 10px;
+  background: #020617;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  color: #38bdf8;
+}
+
+/* divider */
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 20px 0;
+}
+
+/* footer */
+footer {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: #6b7280;
+}

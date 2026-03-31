@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Request Header Parser</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <div class="app">
+    <header>
+      <h1>Request Header Parser</h1>
+      <p class="subtitle">Inspect your request metadata instantly</p>
+    </header>
+
+    <section class="card">
+
+      <h2>Try it</h2>
+      <button onclick="getData()">Fetch My Info</button>
+
+      <pre id="output">{ }</pre>
+
+      <div class="divider"></div>
+
+      <h3>Endpoint</h3>
+      <code>/api/whoami</code>
+
+      <h3>Example Response</h3>
+      <code>
+{
+  "ipaddress": "127.0.0.1",
+  "language": "en-US",
+  "software": "Mozilla/5.0"
+}
+      </code>
+
+    </section>
+
+    <footer>
+      <p>Node.js • Express For FCC Project</p>
+    </footer>
+  </div>
+
+  <script>
+    function getData() {
+      fetch('/api/whoami')
+        .then(res => res.json())
+        .then(data => {
+          document.getElementById('output').textContent =
+            JSON.stringify(data, null, 2);
+        });
+    }
+  </script>
+
+</body>
+</html>
